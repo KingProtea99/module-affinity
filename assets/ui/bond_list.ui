@@ -1,0 +1,59 @@
+# MealKit UI (hand-written): the characters and how close each is (affinity module).
+#   use affinity modules/affinity/ui/bond_list.ui
+# View model: affinity::BondsVm (modules/affinity/view/AffinityView.h). Action: affinity.talk (the action's list index is the row).
+@format ui 1
+board bond_list 1920 1080
+  navigation
+  frame window
+    pos 610 180
+    size 700 hug
+    constraints center center
+    visible open
+    layout column
+    gap 16
+    padding 28 32
+    fill #000000D0
+    radius 16
+    text title
+      size fill hug
+      key affinity.title
+      fontSize 36
+      color #FFFFFF
+    end
+    frame rows
+      size fill hug
+      layout column
+      gap 8
+      list rows
+      frame row
+        size fill 56
+        layout row
+        align center
+        gap 16
+        padding 0 16
+        fill #FFFFFF14
+        radius 10
+        button affinity.talk
+        on hover fill #FFFFFF28
+        on focus stroke 2 #FFD86A
+        text label
+          size fill hug
+          content {title}
+          fontSize 24
+          color #FFFFFF
+          when {blocked} color #FFFFFF70
+        end
+        text rank
+          content {rank}
+          fontSize 24
+          color #FF9EC4
+        end
+        text points
+          content {points}
+          fontSize 20
+          color #FFFFFFB0
+        end
+      end
+    end
+  end
+end

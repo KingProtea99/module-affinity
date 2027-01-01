@@ -1,0 +1,14 @@
+# Example characters: copy to your project's assets/bond/ and edit. (Kept under docs/ so a game does not read it by itself.)
+@format bond 1
+
+bond mira
+  title Mira
+  ranks 20 60 120 200
+  likes cake, plush
+  dislikes coffee
+
+bond juno
+  title Juno
+  ranks 30 90 180
+  likes coffee, book
+  dislikes plush

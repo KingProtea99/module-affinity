@@ -1,0 +1,14 @@
+# MealKit source module (docs/MODULES.md in the engine). Read by the engine build and tools\module.ps1.
+@format module 1
+name affinity
+version 0.1.0
+engine 0.9.74
+title Character Bonds
+summary Affinity with characters: talk, give gifts and reach new ranks
+category characters
+features Characters written as text, no code | Liked and disliked gifts | Ranks with rewards through events | Daily limits
+summary.ko 캐릭터 호감도: 대화하고 선물해 새 단계에 도달
+features.ko 코드 없이 글로 쓰는 캐릭터 | 좋아하는 선물과 싫어하는 선물 | 이벤트로 보상 주는 호감 단계 | 하루 횟수 제한
+tags anime affinity gifts visual-novel ui
+icon gameplay
+requires sim 0.1

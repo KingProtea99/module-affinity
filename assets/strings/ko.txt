@@ -1,0 +1,3 @@
+# Affinity module text (Korean).
+@format strings 1
+affinity.title = 호감도
