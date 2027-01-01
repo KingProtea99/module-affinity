@@ -71,5 +71,6 @@ Between matches, keep `affinity::save(...)` in your save file and bring it back 
 
 ## Version history
 
+- 0.1.2: the game text in Japanese, Chinese (Simplified and Traditional), Spanish, French, German and Brazilian Portuguese (machine translated)
 - 0.1.1: the screen can be filled from the composed state (it crashed when asking for the settings of a system on a Pawn); the docs say how to keep bonds through a respawn
 - 0.1.0: first version
