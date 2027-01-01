@@ -46,4 +46,13 @@ inline void fill(BondsVm& vm, const Bonds& bonds, const Files& files, const Tuni
     }
 }
 
+// For the registered system: view code can't read the settings of a system on a Pawn or Player, so the state carries the one
+// the screen needs
+template <class Strings>
+inline void fill(BondsVm& vm, const Affinity& state, const Files& files, const Strings& strings) {
+    Tuning tuning;
+    tuning.talksPerDay = state.talksPerDay;
+    fill(vm, state.bonds, files, tuning, strings);
+}
+
 } // namespace affinity

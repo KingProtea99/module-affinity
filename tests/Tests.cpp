@@ -83,6 +83,7 @@ static void all() {
     CHECK(act("newDay", 1, nullptr) && act("give", 1, "mira.gift") && act("talk", 1, "mira") && act("add", -5, "mira"));
     const Affinity* a = affinityOf(parts);
     CHECK(a && a->bonds.points[0] == 25);
+    CHECK(a && a->talksPerDay > 0); // the screen reads the setting from the state
     mealkit::setProjectRoot(before);
     fs::remove_all(dir);
 }
