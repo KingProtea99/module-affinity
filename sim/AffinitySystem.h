@@ -39,6 +39,7 @@ bool read(Files& out, const std::vector<mealkit::systems::SourceFile>& files, me
 MEALKIT_STRUCT(Affinity) {
     MEALKIT_FIELD(Bonds, bonds, {}, "Bonds");
     MEALKIT_FIELD(u32, files, 0, "Which bond files the numbers belong to");
+    MEALKIT_FIELD(u32, talksPerDay, 0, "The talksPerDay setting, for the screen");
 };
 
 inline const Affinity* affinityOf(const mealkit::systems::ComponentStore& parts, const char* kind = mealkit::systems::kMatchKind, u32 slot = 0) {

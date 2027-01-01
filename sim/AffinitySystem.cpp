@@ -120,6 +120,7 @@ namespace {
 void attach(Context& c, Affinity& a, u32) {
     a = {};
     a.files = c.dataAs<Files>().numbering;
+    a.talksPerDay = c.tuningAs<Tuning>().talksPerDay;
 }
 
 // Context::name: the character (talk, add), or character.gift (give)
@@ -127,6 +128,7 @@ bool act(Context& c, Affinity& a, u32 slot, u32 action, f32 amount) {
     const Files& files = c.dataAs<Files>();
     const Tuning& t = c.tuningAs<Tuning>();
     if (a.files != files.numbering) attach(c, a, slot);
+    a.talksPerDay = t.talksPerDay; // the composition can be edited mid-match
     if (action == kNewDay) return newDay(a.bonds);
     if (!c.name) return false;
     const std::string_view name = c.name;
